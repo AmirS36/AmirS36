@@ -3,19 +3,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:9333EA&height=200&section=header&text=Amir%20Sofer&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 </p>
 
-<p align="center">
-  <b>Computer Science Graduate · Full-Stack Developer</b>
-</p>
+<h3 align="center">Computer Science Graduate · Full-Stack Developer</h3>
 
 ---
 
-##  About Me  
- B.Sc. Computer Science graduate from **The Academic College of Tel Aviv-Yaffo (2022)**  
- Passionate about **Full-Stack Development, Clean Code, and Scalable Systems**  
- Experienced with **TypeScript, React, Node.js, Java, C#**  
----
+## About Me  
+B.Sc. Computer Science graduate from **The Academic College of Tel Aviv-Yaffo (2022)**  
+Passionate about **Full-Stack Development, Clean Code, and Scalable Systems**  
+Experienced with **TypeScript, React, Node.js, Java, C#**  
 
-## 🛠️ Technologies & Skills  
+## Technologies & Skills  
 
 ###  Languages  
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) 
